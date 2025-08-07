@@ -1,0 +1,139 @@
+/* ملف أنماط RTL - rtl.css */
+
+/* الأنماط الأساسية للاتجاه من اليمين إلى اليسار */
+html[lang="ar"] {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="ar"] body {
+  font-family: 'Tajawal', 'Poppins', sans-serif;
+}
+
+/* أنماط القائمة الرئيسية */
+html[lang="ar"] .header-inner,
+html[lang="ar"] .nav-list {
+  flex-direction: row-reverse;
+}
+
+html[lang="ar"] .logo {
+  margin-right: 0;
+  margin-left: 20px;
+}
+
+html[lang="ar"] .nav-list li {
+  margin-right: 0;
+  margin-left: 20px;
+}
+
+html[lang="ar"] .nav-list li:last-child {
+  margin-left: 0;
+}
+
+/* أنماط قسم البطل */
+html[lang="ar"] .hero-content {
+  text-align: right;
+}
+
+html[lang="ar"] .hero-buttons {
+  flex-direction: row-reverse;
+}
+
+html[lang="ar"] .btn {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+/* أنماط أقسام المحتوى */
+html[lang="ar"] .section-header {
+  text-align: right;
+}
+
+html[lang="ar"] .services-grid,
+html[lang="ar"] .features-grid {
+  flex-direction: row-reverse;
+}
+
+html[lang="ar"] .service-card,
+html[lang="ar"] .feature-card {
+  text-align: right;
+}
+
+html[lang="ar"] .service-icon,
+html[lang="ar"] .feature-icon {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+/* أنماط قسم الشهادات */
+html[lang="ar"] .testimonial-content {
+  text-align: right;
+}
+
+html[lang="ar"] .testimonial-rating {
+  justify-content: flex-end;
+}
+
+html[lang="ar"] .testimonial-controls {
+  flex-direction: row-reverse;
+}
+
+/* أنماط قسم الدعوة للعمل */
+html[lang="ar"] .cta-content {
+  text-align: right;
+}
+
+html[lang="ar"] .cta-buttons {
+  flex-direction: row-reverse;
+}
+
+/* أنماط التذييل */
+html[lang="ar"] .footer-grid {
+  flex-direction: row-reverse;
+}
+
+html[lang="ar"] .footer-col {
+  text-align: right;
+}
+
+html[lang="ar"] .footer-col ul {
+  padding-right: 0;
+}
+
+html[lang="ar"] .footer-col ul li a:before {
+  margin-right: 0;
+  margin-left: 8px;
+  transform: rotate(180deg);
+}
+
+html[lang="ar"] .contact-info li i {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+html[lang="ar"] .social-icons a {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+/* أنماط أزرار العائمة */
+html[lang="ar"] .floating-buttons {
+  left: 20px;
+  right: auto;
+}
+
+/* أنماط القائمة المحمولة */
+html[lang="ar"] .mobile-menu {
+  left: auto;
+  right: -100%;
+  text-align: right;
+}
+
+html[lang="ar"] .mobile-menu.active {
+  left: auto;
+  right: 0;
+}
+
+html[lang="ar"] .mobile-menu ul li {
+  padding: 10px 20px 10px 0;
+}

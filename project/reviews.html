@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Reviews - CleanQatar</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+  <style>
+    /* Add or adjust any custom styles here if needed */
+    .social-icons a {
+        margin: 0 10px; /* Adjust spacing between icons */
+        color: inherit; /* Inherit color from parent or set a specific color */
+        font-size: 24px; /* Adjust icon size */
+        text-decoration: none;
+        transition: color 0.3s ease; /* Smooth color transition on hover */
+    }
+    .social-icons a:hover {
+        color: #007bff; /* Example hover color, adjust as needed */
+    }
+    .contact-info li {
+        margin-bottom: 10px; /* Space out contact list items */
+    }
+    .contact-info i {
+        margin-right: 10px; /* Space between icon and text */
+        color: #007bff; /* Example icon color, adjust as needed */
+    }
+    /* Specific styles for reviews section */
+    .review-item {
+        background-color: #fff;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .review-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+    .review-author {
+        font-weight: bold;
+    }
+    .review-rating .fas {
+        color: #ffc107; /* Star color */
+    }
+    .review-text {
+        color: #555;
+        line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <header class="header" id="header">
+      <div class="container">
+        <div class="header-inner">
+          <div class="logo">
+            <a href="/">
+              <span>Clean<strong>Qatar</strong></span>
+            </a>
+          </div>
+          <nav class="main-nav">
+            <ul class="nav-list">
+              <li><a href="/">Home</a></li>
+              <li><a href="/about.html">About Us</a></li>
+              <li><a href="/services.html">Services</a></li>
+              <li><a href="/packages.html">Packages</a></li>
+              <li><a href="/reviews.html" class="active">Reviews</a></li>
+              <li><a href="/contact.html">Contact</a></li>
+              <li class="lang-switch"><a href="#" id="langToggle">العربية</a></li>
+            </ul>
+          </nav>
+          <div class="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html">About Us</a></li>
+        <li><a href="/services.html">Services</a></li>
+        <li><a href="/packages.html">Packages</a></li>
+        <li><a href="/reviews.html" class="active">Reviews</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li class="lang-switch"><a href="#" id="mobileLangToggle">العربية</a></li>
+      </ul>
+    </div>
+
+    <section class="page-header">
+      <div class="container">
+        <h1>Customer Reviews</h1>
+        <div class="breadcrumb">
+          <a href="/">Home</a> / <span>Reviews</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section section-padding">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <h2>What Our Customers Say</h2>
+          <p>Hear from satisfied clients about their experience with CleanQatar</p>
+        </div>
+
+        <div class="reviews-list">
+          <div class="review-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="review-header">
+              <span class="review-author">Ahmed K.</span>
+              <div class="review-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+            <div class="review-text">
+              "CleanQatar provided an excellent deep cleaning service for my villa. The team was professional, thorough, and left my home sparkling clean. Highly recommended!"
+            </div>
+          </div>
+
+          <div class="review-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="review-header">
+              <span class="review-author">Fatima A.</span>
+              <div class="review-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+            </div>
+            <div class="review-text">
+              "Very happy with the regular office cleaning service. They are reliable and maintain a high standard of cleanliness. It makes a big difference to our workspace."
+            </div>
+          </div>
+
+          <div class="review-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="review-header">
+              <span class="review-author">Omar B.</span>
+              <div class="review-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+            </div>
+            <div class="review-text">
+              "Used their post-construction cleaning service and was impressed. They managed to get rid of all the dust and left the place looking brand new. Great job!"
+            </div>
+          </div>
+
+          </div>
+
+        <div class="text-center mt-8" data-aos="fade-up">
+            <h3>Share Your Experience</h3>
+            <p>Have you used our services? We'd love to hear your feedback!</p>
+            <a href="/contact.html" class="btn btn-primary mt-4">Leave a Review</a>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <span>Clean<strong>Qatar</strong></span>
+            </div>
+            <p>Professional cleaning services across Qatar. We provide quality cleaning for homes, offices, villas, and more.</p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/share/1EbN5TKf2h/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/dorrat_almanzel?igsh=Y2lmaTE4MmxoeXA2&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.tiktok.com/@dorrat_almanzel?_t=ZS-8wKD7nYukmf&_r=1" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+              <a href="https://wa.me/97450074576" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/about.html">About Us</a></li>
+              <li><a href="/services.html">Services</a></li>
+              <li><a href="/packages.html">Packages</a></li>
+              <li><a href="/contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="/services.html#home-cleaning">Home Cleaning</a></li>
+              <li><a href="/services.html#office-cleaning">Office Cleaning</a></li>
+              <li><a href="/services.html#villa-cleaning">Villa Cleaning</a></li>
+              <li><a href="/services.html#carpet-cleaning">Carpet Cleaning</a></li>
+              <li><a href="/services.html#sanitization">Sanitization</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="contact-info">
+              <li><i class="fas fa-phone-alt"></i> <a href="tel:+97450074576">+974 5007 4576</a></li>
+              <li><i class="fas fa-envelope"></i> <a href="mailto:dorratalmanzel@gmail.com">dorratalmanzel@gmail.com</a></li>
+              <li><i class="fas fa-map-marker-alt"></i> Al Sadd, Doha, Qatar</li>
+              <li><i class="fas fa-clock"></i> Open: 7 AM - 10 PM</li>
+            </ul>
+             <a href="https://wa.me/97450074576" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 CleanQatar. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="floating-buttons">
+      <a href="https://wa.me/97450074576" class="floating-btn whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="tel:+97450074576" class="floating-btn phone" aria-label="Call">
+        <i class="fas fa-phone-alt"></i>
+      </a>
+    </div>
+  </div>
+
+  <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

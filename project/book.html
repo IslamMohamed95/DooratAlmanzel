@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Now - CleanQatar</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap">
+</head>
+<body>
+  <div id="app">
+    <header class="header" id="header">
+      <div class="container">
+        <div class="header-inner">
+          <div class="logo">
+            <a href="/">
+              <span>Clean<strong>Qatar</strong></span>
+            </a>
+          </div>
+          <nav class="main-nav">
+            <ul class="nav-list">
+              <li><a href="/" data-translate="Home">Home</a></li>
+              <li><a href="/about.html" data-translate="About Us">About Us</a></li>
+              <li><a href="/services.html" data-translate="Services">Services</a></li>
+              <li><a href="/packages.html" data-translate="Packages">Packages</a></li>
+              <li><a href="/reviews.html" data-translate="Reviews">Reviews</a></li>
+              <li><a href="/contact.html" data-translate="Contact">Contact</a></li>
+              <li class="lang-switch"><a href="#" id="langToggle">العربية</a></li>
+            </ul>
+          </nav>
+          <div class="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu">
+      <ul>
+        <li><a href="/" data-translate="Home">Home</a></li>
+        <li><a href="/about.html" data-translate="About Us">About Us</a></li>
+        <li><a href="/services.html" data-translate="Services">Services</a></li>
+        <li><a href="/packages.html" data-translate="Packages">Packages</a></li>
+        <li><a href="/reviews.html" data-translate="Reviews">Reviews</a></li>
+        <li><a href="/contact.html" data-translate="Contact">Contact</a></li>
+        <li class="lang-switch"><a href="#" id="mobileLangToggle">العربية</a></li>
+      </ul>
+    </div>
+
+    <section class="page-header">
+      <div class="container">
+        <h1 data-translate="Book Now">Book Now</h1>
+        <div class="breadcrumb">
+          <a href="/" data-translate="Home">Home</a> / <span data-translate="Book Now">Book Now</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section section-padding">
+      <div class="container">
+        <div class="booking-grid">
+          <div class="booking-form-container" data-aos="fade-right">
+            <div class="section-header left-align">
+              <h2 data-translate="Book Your Cleaning Service">Book Your Cleaning Service</h2>
+              <p data-translate="Fill out the form below to request a service">Fill out the form below to request a service</p>
+            </div>
+            
+            <form id="bookingForm" class="booking-form">
+              <div class="form-group">
+                <label for="fullname" data-translate="Full Name *">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" required>
+              </div>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone" data-translate="Phone Number *">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="email" data-translate="Email">Email</label>
+                  <input type="email" id="email" name="email">
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="address" data-translate="Address *">Address *</label>
+                <input type="text" id="address" name="address" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="service" data-translate="Service Type *">Service Type *</label>
+                <select id="service" name="service" required>
+                  <option value="" data-translate="Select a service">Select a service</option>
+                  <option value="home-cleaning" data-translate="Home Cleaning">Home Cleaning</option>
+                  <option value="office-cleaning" data-translate="Office Cleaning">Office Cleaning</option>
+                  <option value="villa-cleaning" data-translate="Villa & Palace Cleaning">Villa & Palace Cleaning</option>
+                  <option value="carpet-cleaning" data-translate="Carpet & Upholstery Cleaning">Carpet & Upholstery Cleaning</option>
+                  <option value="post-construction" data-translate="Post-Construction Cleaning">Post-Construction Cleaning</option>
+                  <option value="sanitization" data-translate="Disinfection & Sanitization">Disinfection & Sanitization</option>
+                </select>
+              </div>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date" data-translate="Preferred Date *">Preferred Date *</label>
+                  <input type="date" id="date" name="date" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="time" data-translate="Preferred Time *">Preferred Time *</label>
+                  <select id="time" name="time" required>
+                    <option value="" data-translate="Select time">Select time</option>
+                    <option value="morning" data-translate="Morning (8AM - 12PM)">Morning (8AM - 12PM)</option>
+                    <option value="afternoon" data-translate="Afternoon (12PM - 4PM)">Afternoon (12PM - 4PM)</option>
+                    <option value="evening" data-translate="Evening (4PM - 8PM)">Evening (4PM - 8PM)</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="package" data-translate="Package (Optional)">Package (Optional)</label>
+                <select id="package" name="package">
+                  <option value="" data-translate="Select a package">Select a package</option>
+                  <option value="basic-home" data-translate="Basic Home (3 hours)">Basic Home (3 hours)</option>
+                  <option value="standard-home" data-translate="Standard Home (Weekly)">Standard Home (Weekly)</option>
+                  <option value="premium-home" data-translate="Premium Home (Monthly)">Premium Home (Monthly)</option>
+                  <option value="small-office" data-translate="Small Office">Small Office</option>
+                  <option value="medium-office" data-translate="Medium Office">Medium Office</option>
+                  <option value="large-office" data-translate="Large Office">Large Office</option>
+                  <option value="custom" data-translate="Custom Package">Custom Package</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="notes" data-translate="Additional Notes">Additional Notes</label>
+                <textarea id="notes" name="notes" rows="4"></textarea>
+              </div>
+              
+              <div class="form-submit">
+                <button type="submit" class="btn btn-primary" data-translate="Submit Request">Submit Request</button>
+              </div>
+            </form>
+          </div>
+          
+          <div class="booking-sidebar" data-aos="fade-left">
+            <div class="booking-info-card">
+              <h3 data-translate="How It Works">How It Works</h3>
+              <ul class="booking-steps">
+                <li>
+                  <div class="step-number">1</div>
+                  <div class="step-content">
+                    <h4 data-translate="Submit Your Request">Submit Your Request</h4>
+                    <p data-translate="Fill out the booking form with your details and service requirements.">Fill out the booking form with your details and service requirements.</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="step-number">2</div>
+                  <div class="step-content">
+                    <h4 data-translate="Confirmation">Confirmation</h4>
+                    <p data-translate="We'll contact you to confirm your booking and discuss any specific requirements.">We'll contact you to confirm your booking and discuss any specific requirements.</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="step-number">3</div>
+                  <div class="step-content">
+                    <h4 data-translate="Service Delivery">Service Delivery</h4>
+                    <p data-translate="Our professional team arrives at your location at the scheduled time.">Our professional team arrives at your location at the scheduled time.</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="step-number">4</div>
+                  <div class="step-content">
+                    <h4 data-translate="Satisfaction Check">Satisfaction Check</h4>
+                    <p data-translate="We ensure your complete satisfaction with our service.">We ensure your complete satisfaction with our service.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            
+            <div class="need-help-card">
+              <h3 data-translate="Need Help?">Need Help?</h3>
+              <p data-translate="If you need assistance with booking or have questions about our services, feel free to contact us directly.">If you need assistance with booking or have questions about our services, feel free to contact us directly.</p>
+              <div class="contact-options">
+                <a href="https://wa.me/97455555555" class="btn btn-whatsapp btn-block"><i class="fab fa-whatsapp"></i> <span data-translate="WhatsApp Us">WhatsApp Us</span></a>
+                <a href="tel:+97455555555" class="btn btn-outline btn-block"><i class="fas fa-phone-alt"></i> <span data-translate="Call Us">Call Us</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section section-padding bg-light">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 data-translate="What Our Customers Say">What Our Customers Say</h2>
+          <p data-translate="Don't just take our word for it">Don't just take our word for it</p>
+        </div>
+        <div class="testimonials-slider" data-aos="fade-up">
+          <div class="testimonial-container" id="testimonials-container">
+            <div class="testimonial-slide">
+              <div class="testimonial-content">
+                <div class="testimonial-rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p>"Booking was simple and straightforward. The team arrived on time and did an excellent job cleaning our villa. Very impressed with the service!"</p>
+                <div class="testimonial-author">
+                  <h4>Fatima Al-Sulaiti</h4>
+                  <p>Al Waab, Qatar</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-content">
+                <div class="testimonial-rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p>"I've been using CleanQatar for my office space for over 6 months now. Their attention to detail and consistency is remarkable. Highly recommended!"</p>
+                <div class="testimonial-author">
+                  <h4>James Wilson</h4>
+                  <p>West Bay, Qatar</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-content">
+                <div class="testimonial-rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p>"What I love most about CleanQatar is their flexibility. They accommodate my schedule and always deliver excellent results. Their booking system is also very convenient."</p>
+                <div class="testimonial-author">
+                  <h4>Mariam Al-Attiyah</h4>
+                  <p>The Pearl, Qatar</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-controls">
+            <button class="testimonial-btn prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="testimonial-btn next"><i class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <span>Clean<strong>Qatar</strong></span>
+            </div>
+            <p data-translate="Professional cleaning services across Qatar. We provide quality cleaning for homes, offices, villas, and more.">Professional cleaning services across Qatar. We provide quality cleaning for homes, offices, villas, and more.</p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/share/1EbN5TKf2h/?mibextid=wwXIfr"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/dorrat_almanzel?igsh=Y2lmaTE4MmxoeXA2&utm_source=qr"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.tiktok.com/@dorrat_almanzel?_t=ZS-8wKD7nYukmf&_r=1"><i class="fab fa-tiktok"></i></a>
+              
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4 data-translate="Quick Links">Quick Links</h4>
+            <ul>
+              <li><a href="/" data-translate="Home">Home</a></li>
+              <li><a href="/about.html" data-translate="About Us">About Us</a></li>
+              <li><a href="/services.html" data-translate="Services">Services</a></li>
+              <li><a href="/packages.html" data-translate="Packages">Packages</a></li>
+              <li><a href="/contact.html" data-translate="Contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 data-translate="Our Services">Our Services</h4>
+            <ul>
+              <li><a href="/services.html#home-cleaning" data-translate="Home Cleaning">Home Cleaning</a></li>
+              <li><a href="/services.html#office-cleaning" data-translate="Office Cleaning">Office Cleaning</a></li>
+              <li><a href="/services.html#villa-cleaning" data-translate="Villa Cleaning</a></li>
+              <li><a href="/services.html#carpet-cleaning" data-translate="Carpet Cleaning</a></li>
+              <li><a href="/services.html#sanitization" data-translate="Sanitization">Sanitization</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 data-translate="Contact Us">Contact Us</h4>
+            <ul class="contact-info">
+              <li><i class="fas fa-phone-alt"></i> +974 5555 5555</li>
+              <li><i class="fas fa-envelope"></i> dorratalmanzel@gmail.com</li>
+              <li><i class="fas fa-map-marker-alt"></i> Al Sadd, Doha, Qatar</li>
+              <li><i class="fas fa-clock"></i> <span data-translate="Open:">Open:</span> 7 AM - 10 PM</li>
+            </ul>
+            <a href="https://wa.me/97455555555" class="btn btn-whatsapp btn-sm"><i class="fab fa-whatsapp"></i> <span data-translate="WhatsApp">WhatsApp</span></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 CleanQatar. <span data-translate="All Rights Reserved.">All Rights Reserved.</span></p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="floating-buttons">
+      <a href="https://wa.me/97455555555" class="floating-btn whatsapp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="tel:+97455555555" class="floating-btn phone">
+        <i class="fas fa-phone-alt"></i>
+      </a>
+    </div>
+
+    <div class="modal" id="successModal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="modal-icon success">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h3 data-translate="Booking Successful!">Booking Successful!</h3>
+        <p data-translate="Thank you for your booking request. We'll contact you shortly to confirm the details.">Thank you for your booking request. We'll contact you shortly to confirm the details.</p>
+        <button class="btn btn-primary modal-btn">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/booking.js"></script>
+  <script type="module" src="/js/language.js"></script>
+</body>
+</html>
